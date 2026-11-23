@@ -6,9 +6,9 @@ This analysis tests that on two years of sales data from an online store: 1,000 
 
 ## Findings
 
-- **Bigger orders drive profit, not more of them.** Every order earns a margin of between 12% and 21%, and monthly margin stays between 16.0% and 17.7%, so profit is a steady ~17% of revenue. What moves revenue is order size: average order value more than triples from the weakest month (€61.5k, March 2019) to the strongest (€198k, December 2019), while monthly order counts stay between 28 and 55. Across the 24 months, profit correlates with average order value at 0.88 and with order count at 0.37.
+- **Bigger orders drive profit, not more of them.** Every order earns a margin of between 12% and 21%, and monthly margin stays between 16.0% and 17.7%, so profit is a steady ~17% of revenue. What moves revenue is order size: average order value more than triples from the weakest month (£61.5k, March 2019) to the strongest (£198k, December 2019), while monthly order counts stay between 28 and 55. Across the 24 months, profit correlates with average order value at 0.88 and with order count at 0.37.
 - **The strongest months are big-order months.** June and December are the two most profitable months in both years. December 2019 earned 8.0% of the two-year profit from 4.4% of the orders. December 2020 had only 33 orders, among the four quietest months, yet was still the second most profitable month of 2020.
-- **Reps with very few orders earn less per order; beyond that, the data cannot tell reps apart.** Average profit per order ranges from €9,952 to €22,405, and the six lowest averages all belong to reps with 12 or fewer orders. Among the 29 reps with ten or more orders there is almost no link between order count and profit per order, and only one of all 35 reps falls outside a two-standard-error band, roughly what chance alone would produce.
+- **Reps with very few orders earn less per order; beyond that, the data cannot tell reps apart.** Average profit per order ranges from £9,952 to £22,405, and the six lowest averages all belong to reps with 12 or fewer orders. Among the 29 reps with ten or more orders there is almost no link between order count and profit per order, and only one of all 35 reps falls outside a two-standard-error band, roughly what chance alone would produce.
 
 ## Order count vs order size
 
@@ -33,7 +33,7 @@ Margin barely moves (the axis starts at 15%). Because it is close to constant, p
 
 Each bar is a month's share of total profit minus its share of total orders. A bar above zero means the month earned more than its order count alone would suggest. June, July and December sit well above zero in both years, and February and March sit below: the same months that lead and trail on average order value.
 
-A handful of very large orders makes much of the difference. All five of the largest orders in the dataset (€313k–€384k) were placed in December, four of them in December 2019.
+A handful of very large orders makes much of the difference. All five of the largest orders in the dataset (£313k–£384k) were placed in December, four of them in December 2019.
 
 ## Sales reps
 
@@ -51,7 +51,7 @@ Beyond those reps, the differences are within what chance would produce. Only on
 
 - **Cleaning.** Power Query ([`let.pq`](let.pq)) loads the CSV and sets data types. The source had no missing or invalid values. A profit column (order value minus cost) is added to the table.
 - **Strong and weak months.** A month is strong if its profit is more than one standard deviation above that year's monthly mean, and weak if more than one below. The data has no targets, so months are judged against each other.
-- **Order size.** Orders are classed as small, average or large with the same one-standard-deviation rule on order value: small is under €51.6k, large over €175.1k.
+- **Order size.** Orders are classed as small, average or large with the same one-standard-deviation rule on order value: small is under £51.6k, large over £175.1k.
 - **Sales reps.** Reps are judged on average profit per order rather than totals, since their order counts range from 2 to 56. Each rep's average is compared with a band of two standard errors either side of the overall mean, so reps with few orders are not over-read.
 
 ## Limitations
